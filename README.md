@@ -1,17 +1,24 @@
-# Hi, I'm Tanush Agarwal
+# Hi, I'm Tanush Agarwal 👋
 
-Final-year B.Tech CSE student (graduating 2027), building projects in data analytics, machine learning and NLP.
+B.Tech CSE student (Bundelkhand University, graduating 2027). I turn messy data into decisions, and build ML/NLP systems that are tested, not just demoed.
 
-**Looking for:** Data Analyst · Data Science · AI/ML internships and entry-level roles
+**Open to:** Data Analyst · Data Science · AI/ML roles
 
-## Projects
-- **[People You May Know: Friend & Page Recommender](https://github.com/Tanush-00/people-you-may-know-recommender)**: mutual-friend recommender with data cleaning and leave-one-out evaluation; 3.25x better than random (Hit@3) on a real friendship network.
-  
+## Featured Projects
+
+| Project | What it does | Result |
+|---|---|---|
+| [Olist Retention Analysis](https://github.com/Tanush-00/olist-retention-analysis) · [Live dashboard](https://tanush-00.github.io/olist-retention-analysis/dashboard/olist_dashboard.html) | SQL + Python analysis of 99,441 e-commerce orders: repeat purchase, RFM segments, seller delays | 97.8% of customers never buy again; 2 RFM segments hold 57% of revenue |
+| [Lecture Search Assistant](LINK) | RAG assistant that answers from lecture videos with timestamps, and refuses when it doesn't know | Top-3 recall 85% vs 80% keyword search; 197 automated tests, CI green |
+| [Instagram Analytics](LINK) | Cleaning and analysing engagement data (Pandas, NumPy) | LINK-WALA RESULT YAHAN |
+| [People You May Know](LINK) | Mutual-friend recommender, leave-one-out evaluation | 3.25x better than random (Hit@3) on a real friendship network |
+| [Heatwave Early Warning](LINK) | LightGBM + Streamlit heatwave warning for Indian cities | RESULT YAHAN |
+
 ## Skills
-- **Analysis:** SQL (PostgreSQL), Python (Pandas, NumPy), Excel
+- **Analysis:** SQL (PostgreSQL: joins, window functions), Python (Pandas, NumPy), Excel
 - **BI:** Power BI (DAX)
-- **ML / AI:** NLP, RAG, embeddings, recommendation systems
-- **Tools:** Git, Jupyter, VS Code
+- **ML / AI:** Scikit-learn, NLP, RAG, embeddings, recommendation systems, LightGBM
+- **Tools:** Git, GitHub Actions, Jupyter, VS Code
 
 ## Connect
 [LinkedIn](https://www.linkedin.com/in/tanush-agarwal-)
