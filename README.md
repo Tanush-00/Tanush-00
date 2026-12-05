@@ -23,4 +23,4 @@ B.Tech CSE student (Bundelkhand University, graduating 2027). I turn messy data 
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/tanush-agarwal-) · tanushagarawal88@gmail.com
+[LinkedIn](https://www.linkedin.com/in/-tanush-agarwal)· tanushagarawal88@gmail.com
